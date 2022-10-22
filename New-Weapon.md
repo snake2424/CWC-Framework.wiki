@@ -6,12 +6,13 @@ copy it into the scripts\weapons folder and modify as your pleasing
 
 
 
-Original Weapon Files Download can be found here (uh give me a sec to extract it lmao)
+Original Weapon Files Download can be found [here](https://github.com/snake2424/CWC-Framework/files/9845157/weapons.zip)
 
 
 
 
 or extracted via [Titanfall 2 VPK Tool](https://github.com/Wanty5883/Titanfall2/blob/master/tools/Titanfall_VPKTool3.4_Portable.zip)
+
 
 
 
