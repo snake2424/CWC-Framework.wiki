@@ -11,7 +11,7 @@ Original Weapon Files Download can be found here (uh give me a sec to extract it
 
 
 
-or extracted via [Titanfall 2 VPK Tool](github.com/Wanty5883/Titanfall2/raw/master/tools/Titanfall_VPKTool3.4_Portable.zip)
+or extracted via [Titanfall 2 VPK Tool](https://github.com/Wanty5883/Titanfall2/blob/master/tools/Titanfall_VPKTool3.4_Portable.zip)
 
 
 
