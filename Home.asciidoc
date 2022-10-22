@@ -1,0 +1,3 @@
+**Welcome to the CWC-Framework wiki!**
+
+This is a wiki on how to precache and create a new weapon.
